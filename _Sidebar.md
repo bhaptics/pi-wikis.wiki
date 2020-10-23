@@ -1,0 +1,1 @@
+ - [Dev Setting](https://github.com/bhaptics/pi-wikis/wiki/set-dev)
