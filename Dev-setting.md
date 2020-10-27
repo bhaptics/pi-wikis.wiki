@@ -65,6 +65,20 @@
     ZSH_THEME="robbyrussell" to ZSH_THEME="powerlevel10k/powerlevel10k"
     sudo reboot(p10k configuraion will start automatically)
     ```
+  - #### amend path
+    ```
+    nano ~/.zshrc
+    # If you come from bash you might have to change your $PATH.
+    # export PATH=$HOME/bin:/usr/local/bin:$PATH
+    export PATH=/sbin:$PATH
+    ```
+    if needs to add nvm
+    ```
+    export NVM_DIR="$([ -z "${XDG_CONFIG_HOME-}" ] && printf %s "${HOME}/.nvm" || printf %s 
+    "${XDG_CONFIG_HOME}/nvm")"
+    [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh" # This loads nvm
+    ```
 
 #### Etc
-- [https://gregology.net/2018/09/raspberry-pi-time-machine/](https://gregology.net/2018/09/raspberry-pi-time-machine/)
+- [raspberry pi time machine](https://gregology.net/2018/09/raspberry-pi-time-machine/)
+- [change default shell](https://www.cyberciti.biz/faq/change-my-default-shell-in-linux-using-chsh/)
