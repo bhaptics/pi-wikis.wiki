@@ -61,8 +61,10 @@
   - #### theme to powerlevel10k - https://github.com/romkatv/powerlevel10k
     ```
     git clone --depth=1 https://github.com/romkatv/powerlevel10k.git ${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/themes/powerlevel10k
+    nano ~/.zshrc
+    ZSH_THEME="robbyrussell" to ZSH_THEME="powerlevel10k/powerlevel10k"
+    sudo reboot(p10k configuraion will start automatically)
     ```
-    Set ZSH_THEME="powerlevel10k/powerlevel10k" in ~/.zshrc
 
 #### Etc
 - [https://gregology.net/2018/09/raspberry-pi-time-machine/](https://gregology.net/2018/09/raspberry-pi-time-machine/)
