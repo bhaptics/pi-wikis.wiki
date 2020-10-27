@@ -1,3 +1,3 @@
  - [Dev Setting](https://github.com/bhaptics/pi-wikis/wiki/set-dev)
-   - test
+   1. Installing os
    - test
