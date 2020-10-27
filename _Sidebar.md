@@ -3,4 +3,4 @@
   2. [Dev setting](https://github.com/bhaptics/pi-wikis/wiki/Dev-setting)
 
 - ### Etc
-  - [Cloning]()
+  - [Cloning](https://github.com/bhaptics/pi-wikis/wiki/Clone-pi-sdcard)
